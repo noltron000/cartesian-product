@@ -1,5 +1,5 @@
 def cartesian_product(array):
-	'''
+	"""
 	Vocabulary:
 	- a collection is an array of arrays
 	- a group is an array within a collection
@@ -14,7 +14,7 @@ def cartesian_product(array):
 	- new_group is a nested array in new_collection
 	- tmp_collection is data not yet added to new_collection
 	- tmp_group is data not yet added to tmp_collection
-	'''
+	"""
 
 	# new_collection starts as an empty array
 	# old_collection equals the input array parameter
