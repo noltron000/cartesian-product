@@ -1,0 +1,21 @@
+[tool.ruff]
+indent-width = 2  # Width of one tab, used when measuring line length
+target-version = 'py314'  # Newest Python version the code should target
+
+[tool.ruff.format]
+quote-style = 'single'  # Use ' for strings; docstrings are handled by lint
+indent-style = 'tab'  # Indent with tabs, not spaces
+line-ending = 'lf'  # Save files with LF line endings, not CRLF
+
+[tool.ruff.lint]
+# E: pycodestyle errors (PEP 8 indentation, whitespace, blank lines, imports, line length)
+# W: pycodestyle warnings (tabs, trailing whitespace, deprecated checks)
+# Q: flake8-quotes (enforces the quote styles set below)
+# UP: pyupgrade (suggests newer Python syntax for target-version)
+select = ['E', 'W', 'Q', 'UP']  # Rule families to enable
+ignore = ['W191']  # Allow tab indentation, which W191 would flag
+
+[tool.ruff.lint.flake8-quotes]
+inline-quotes = 'single'  # Strings with one quote character use '
+multiline-quotes = 'double'  # Multi-line strings use """
+docstring-quotes = 'double'  # Docstrings use """
