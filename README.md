@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Cartesian Products
 *Check out my **[Medium Post](https://medium.com/@noltron000/understanding-cartesian-products-1efc7879fba1)** about Cartesian products.*
 
